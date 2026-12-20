@@ -1,35 +1,42 @@
+deadzone_mode = scaled_radial
+deadzone = 2000
+deadzone_scale = 8
+mouse_scale = 8192
 
-start = enter          
-back = esc              
+a = enter
+b = esc
+x = ctrl
+y = h
 
-a = enter                
-b = backspace          
-x = pageup               
-y = space                
+start = esc
+back = pageup
 
-
-l1 = pageup             
-r1 = pagedown           
-
-
-left_analog_up = up
-left_analog_down = down
-left_analog_left = left
-left_analog_right = right
-
-
-right_analog_up = ""
-right_analog_down = ""
-right_analog_left = ""
-right_analog_right = ""
-
-
-l2 = ""
-l3 = ""
-r2 = ""
-r3 = ""
+l1 = pageup
+r1 = pagedown
+l2 = home
+r2 = end
+l3 = space
+r3 = enter
 
 up = up
+up = repeat
 down = down
+down = repeat
 left = left
+left = repeat
 right = right
+right = repeat
+
+left_analog_up = up
+left_analog_up = repeat
+left_analog_down = down
+left_analog_down = repeat
+left_analog_left = left
+left_analog_left = repeat
+left_analog_right = right
+left_analog_right = repeat
+
+right_analog_up = mouse_movement_up
+right_analog_down = mouse_movement_down
+right_analog_left = mouse_movement_left
+right_analog_right = mouse_movement_right
