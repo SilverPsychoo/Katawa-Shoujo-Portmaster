@@ -1,7 +1,7 @@
 # Optional MPV videos and handheld controls
 
 Copy the `katawashoujo` directory into your installed Ports directory, merging
-it with the user-supplied game. Copy the launchers to your firmware's Ports
+it with the user-supplied game. Copy the game launcher to your firmware's Ports
 launcher directory (or ports_scripts). The root katawashoujo.gptk is also
 provided for the original package layout; the launcher explicitly loads
 ports/katawashoujo/katawashoujo.gptk.
@@ -21,7 +21,7 @@ The R36S profile uses a 640x480 canvas at 24 FPS, preserving source proportions.
 Optional PC batch: tools/prepare_videos_mpv.cmd (Python 3 plus FFmpeg).
 Set PM_AUTO_PREPARE_VIDEOS=0 to disable preparation, PM_VIDEO_BACKEND=renpy
 for the internal player, or PM_MPV_BIN / PM_FFMPEG_BIN for custom executables.
-Logs: log.txt, mpv-video.log and video-diagnostics.txt from KS Video Check.
+Logs: log.txt and mpv-video.log, plus Ren'Py's traceback.txt when present.
 
 The MPV route was confirmed by the user in KSRE on R36S. The adapter and
 mapping for normal KS still require controller/playthrough testing before
